@@ -9,9 +9,13 @@ Adapting India's MRSI NCCS household classification scheme to Nepal, honestly, u
 
 ## Key findings
 
-**Act 1 — the leakage, quantified.** Against a weighted majority-class baseline of 20.98%: a minimal honest model (education + occupation only) scores 35.96%; adding housing-infrastructure features lifts it to a fully honest **62.39%**; adding the same durable-asset flags that construct the wealth-quintile target itself inflates that to **88.06%**. The honest structural signal and the leakage are roughly equal in magnitude — about half of that headline 88% is the model predicting the target from its own inputs.
+**Act 1 — the leakage, quantified.** Against a weighted majority-class baseline of 20.98%: a minimal honest model (education + occupation only) scores 35.96%; adding housing-infrastructure features lifts it to a fully honest **62.39%**; adding the same durable-asset flags that construct the wealth-quintile target itself inflates that to **88.27%**. The honest structural signal and the leakage are roughly equal in magnitude — about half of that headline 88% is the model predicting the target from its own inputs.
 
-**Act 2 — comparison, not prediction.** The independently-constructed NCCS grade agrees with the census wealth quintile exactly 33.42% of the time, within one adjacent grade 79.16% of the time, and scores a weighted linear Cohen's kappa of **0.4431** — moderate agreement, corrected for chance. The two schemes diverge in specific, describable ways: **asset-poor professionals** (~4.12% of the population — high education, few durables, where NCCS grades them higher than the census index does) and **asset-rich, less-educated households** (~6.84% — many durables, low education, where the census index grades them higher than NCCS does).
+**Act 2 — comparison, not prediction.** The independently-constructed NCCS grade agrees with the census wealth quintile exactly 44.84% of the time, within one adjacent grade 84.40% of the time, and scores a weighted linear Cohen's kappa of **0.5384** — moderate-to-substantial agreement, corrected for chance. The two schemes diverge in specific, describable ways: **asset-poor professionals** (~4.75% of the population — high education, few durables, where NCCS grades them higher than the census index does) and **asset-rich, less-educated households** (~10.85% — many durables, low education, where the census index grades them higher than NCCS does).
+
+## Outputs
+
+Sanitized, aggregate-only figures (no row-level or household-identifiable data) generated from a fresh run of the pipeline against the real survey: [`outputs/`](outputs/). Regenerate with `python -m src.generate_outputs` (same env vars as above).
 
 ## Data
 

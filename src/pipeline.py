@@ -202,7 +202,7 @@ def train_and_evaluate_weighted(df, feature_cols, target_col='NCCS', weight_col=
     print()
 
     calculate_adjacent_class_errors(y_test, y_pred, w_test)
-    return pipeline
+    return pipeline, report_df, accuracy, baseline_weighted_pct
 
 def build_nccs_grades_and_evaluate(df, target_col='NCCS', weight_col='household_wt'):
     df_act2 = df[[target_col, weight_col, 'education_top', 'amenity_score',
